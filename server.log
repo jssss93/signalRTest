@@ -1,0 +1,65 @@
+/Users/jongsu/git/signalRTest/venv/lib/python3.12/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+2025-10-30 11:17:01,983 - __main__ - INFO - 메인 서버 로거 테스트
+2025-10-30 11:17:01,983 - signalr_client - INFO - SignalR 클라이언트 로거 테스트
+/Users/jongsu/git/signalRTest/main.py:98: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/Users/jongsu/git/signalRTest/main.py:123: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+INFO:     Will watch for changes in these directories: ['/Users/jongsu/git/signalRTest']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [18230] using WatchFiles
+/Users/jongsu/git/signalRTest/venv/lib/python3.12/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+2025-10-30 11:17:02,306 - __mp_main__ - INFO - 메인 서버 로거 테스트
+2025-10-30 11:17:02,306 - signalr_client - INFO - SignalR 클라이언트 로거 테스트
+2025-10-30 11:17:02,335 - main - INFO - 메인 서버 로거 테스트
+2025-10-30 11:17:02,335 - signalr_client - INFO - SignalR 클라이언트 로거 테스트
+INFO:     Started server process [18249]
+INFO:     Waiting for application startup.
+2025-10-30 11:17:02,338 - signalr_client - INFO - Azure SignalR Service 엔드포인트: https://ict-dev-kttranslator-signalr-kc.service.signalr.net
+2025-10-30 11:17:02,397 - signalr_client - INFO - Azure SignalR Service 연결 테스트 시작
+2025-10-30 11:17:02,397 - signalr_client - INFO - JWT 토큰 생성 성공
+2025-10-30 11:17:02,489 - signalr_client - INFO - Azure SignalR Service 연결 성공
+2025-10-30 11:17:02,489 - main - INFO - SignalR 클라이언트와 고성능 메시지 전송기가 성공적으로 초기화되었습니다.
+INFO:     Application startup complete.
+2025-10-30 11:17:12,243 - signalr_client - INFO - 메시지 전송 성공 - 대상: group:Session_meeting_YTc3YjBiMDItNDFlOS00MWViLTk2MTItMzkxODQ2YTgwOWE4, 전체시간: 113.71ms (토큰생성: 0.20ms, API호출: 113.50ms), 메시지: 로그 테스트...
+2025-10-30 11:17:12,244 - main - INFO - API 그룹 메시지 전송 완료 - 그룹: Session_meeting_YTc3YjBiMDItND..., API처리시간: 114.05ms, SignalR시간: 114.04ms
+INFO:     127.0.0.1:62359 - "POST /send-to-group HTTP/1.1" 200 OK
+2025-10-30 11:17:26,723 - watchfiles.main - INFO - 1 change detected
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2025-10-30 11:17:26,921 - main - INFO - 고성능 메시지 전송기가 중지되었습니다.
+2025-10-30 11:17:26,921 - signalr_client - INFO - Azure SignalR Service 연결 해제
+2025-10-30 11:17:26,921 - main - INFO - SignalR 클라이언트 연결이 종료되었습니다.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18249]
+/Users/jongsu/git/signalRTest/venv/lib/python3.12/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+2025-10-30 11:17:27,304 - __mp_main__ - INFO - 메인 서버 로거 테스트
+2025-10-30 11:17:27,305 - signalr_client - INFO - SignalR 클라이언트 로거 테스트
+2025-10-30 11:17:27,332 - main - INFO - 메인 서버 로거 테스트
+2025-10-30 11:17:27,332 - signalr_client - INFO - SignalR 클라이언트 로거 테스트
+INFO:     Started server process [18471]
+INFO:     Waiting for application startup.
+2025-10-30 11:17:27,334 - signalr_client - INFO - Azure SignalR Service 엔드포인트: https://ict-dev-kttranslator-signalr-kc.service.signalr.net
+2025-10-30 11:17:27,382 - signalr_client - INFO - Azure SignalR Service 연결 테스트 시작
+2025-10-30 11:17:27,382 - signalr_client - INFO - JWT 토큰 생성 성공
+2025-10-30 11:17:27,410 - watchfiles.main - INFO - 3 changes detected
+2025-10-30 11:17:27,443 - signalr_client - INFO - Azure SignalR Service 연결 성공
+2025-10-30 11:17:27,443 - main - INFO - SignalR 클라이언트와 고성능 메시지 전송기가 성공적으로 초기화되었습니다.
+INFO:     Application startup complete.
